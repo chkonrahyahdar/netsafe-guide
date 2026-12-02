@@ -1,0 +1,31 @@
+/* NetSafe Guide: global reset (replaces the Vite starter index.css) */
+*, *::before, *::after { box-sizing: border-box; }
+
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #CBD5E1;
+  background-color: #0B1120;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  background: #0B1120;
+}
+
+/* Vite starter used display:flex + place-items:center on body and max-width on #root.
+   Both are intentionally removed so the app fills the whole viewport. */
+body { display: block; min-width: 320px; }
+#root { max-width: none; text-align: left; display: block; }
+
+a { color: #38BDF8; text-decoration: none; }
+a:hover { text-decoration: underline; }
+img, svg { max-width: 100%; }
